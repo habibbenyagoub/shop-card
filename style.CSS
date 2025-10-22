@@ -84,3 +84,8 @@ while actually i want to put the same class on the same element */
 .like .active{
     color :red
 }
+
+.price{
+    background-color: transparent;
+    border-color: transparent;
+}
